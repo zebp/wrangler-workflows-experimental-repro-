@@ -1,0 +1,13 @@
+{
+	"name": "wrangler-workflows-experimental-repro",
+	"main": "src/index.js",
+	"compatibility_date": "2026-05-15",
+	"compatibility_flags": ["nodejs_compat", "experimental"],
+	"workflows": [
+		{
+			"name": "workflow-wrangler-workflows-experimental-repro",
+			"binding": "MY_WORKFLOW",
+			"class_name": "MyWorkflow"
+		}
+	]
+}

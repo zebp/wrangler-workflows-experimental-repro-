@@ -1,0 +1,10 @@
+{
+	"name": "wrangler-workflows-experimental-repro",
+	"private": true,
+	"scripts": {
+		"dev": "wrangler dev"
+	},
+	"devDependencies": {
+		"wrangler": "^4.92.0"
+	}
+}
